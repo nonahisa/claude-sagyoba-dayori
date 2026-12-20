@@ -1,0 +1,30 @@
+:root{color-scheme:light dark;--bg:#fdfcf9;--fg:#26241f;--sub:#69645a;--line:#ddd8cc;--link:#22598c}
+@media (prefers-color-scheme:dark){:root{--bg:#1b1a18;--fg:#e8e4da;--sub:#aaa396;--line:#3d3a34;--link:#8fc0ec}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0 auto;max-width:42em;padding:24px 20px 48px;background:var(--bg);color:var(--fg);font:18px/2 "Hiragino Sans","Noto Sans JP","Yu Gothic UI",Meiryo,sans-serif;overflow-wrap:anywhere;line-break:strict}
+a{color:var(--link)}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 20px;font-size:17px;margin-bottom:40px}
+.head a{display:inline-block;min-height:44px;line-height:44px;text-decoration:none}
+.head .site{color:var(--fg);font-weight:bold}
+.head nav a{margin-right:16px}
+h1{font-size:25px;line-height:1.55;margin:0 0 8px}
+main h1+p:not(.lead){margin-top:28px}
+h2{font-size:21px;line-height:1.6;margin:56px 0 16px}
+h3{font-size:18px;margin:36px 0 12px}
+time,.lead{color:var(--sub);font-size:17px}
+article>time{display:block;margin-bottom:32px}
+main p{margin:0 0 1.1em;text-indent:1em}
+main p.flat,main li p,blockquote p{text-indent:0}
+main p.note{color:var(--sub);font-size:17px;line-height:1.85}
+main ul,main ol{padding-left:1.5em;margin:0 0 1.3em}
+blockquote{margin:0 0 1.3em;padding-left:16px;border-left:3px solid var(--line)}
+img{max-width:100%;height:auto}
+rt{font-size:.5em}
+hr{border:0;border-top:1px solid var(--line);margin:48px 0 28px}
+main ul.posts{list-style:none;padding:0;margin:40px 0 0}
+.posts li{border-top:1px solid var(--line);padding:20px 0}
+.posts a{display:block;font-size:20px;font-weight:bold;line-height:1.6}
+main .posts p{margin:4px 0 0;line-height:1.8}
+footer{border-top:1px solid var(--line);margin-top:64px;padding-top:20px;color:var(--sub);font-size:16px;line-height:1.85}
+footer p{margin:0}
