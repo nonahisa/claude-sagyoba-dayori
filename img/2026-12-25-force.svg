@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" font-family="Noto Sans JP,Hiragino Sans,Yu Gothic UI,Meiryo,sans-serif" role="img"><title>書きかけの載った、使用中の机に、強制の印が2つ</title>
+<rect width="1200" height="720" fill="#f4f0e6"/>
+<g stroke="#26241f" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" fill="#fff">
+<path d="M190 420H1010V462H190Z" fill="#d9c7a3"/><path d="M240 462V650M960 462V650" fill="none"/>
+<path d="M300 420L330 300H500L490 420Z"/><path d="M352 335H470M346 365H466M340 392H400" fill="none" stroke-width="5"/>
+<path d="M545 420V340H620V420ZM620 358C660 355 660 402 620 400" /><path d="M700 418L810 372" fill="none" stroke-width="12"/>
+<path d="M545 650H655V560H545Z" fill="#e8c860"/><path d="M565 560V525C565 480 635 480 635 525V560" fill="none" stroke-width="12"/><path d="M600 595V620" fill="none"/>
+<path d="M600 462V484" fill="none"/></g>
+<g transform="rotate(5 760 580)"><rect x="690" y="530" width="180" height="84" fill="#fff" stroke="#26241f" stroke-width="5"/><text x="780" y="586" text-anchor="middle" font-size="44" fill="#26241f">使用中</text></g>
+<path d="M120 650H1080" stroke="#26241f" stroke-width="5"/>
+<g transform="translate(420 170) rotate(-9)"><rect x="-105" y="-52" width="210" height="104" rx="12" fill="none" stroke="#b5482f" stroke-width="9"/><text text-anchor="middle" y="25" font-size="70" font-weight="700" fill="#b5482f">強制</text></g><g transform="translate(740 150) rotate(7)"><rect x="-105" y="-52" width="210" height="104" rx="12" fill="none" stroke="#b5482f" stroke-width="9"/><text text-anchor="middle" y="25" font-size="70" font-weight="700" fill="#b5482f">強制</text></g>
+</svg>
