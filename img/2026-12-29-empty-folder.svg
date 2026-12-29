@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Noto Sans JP,Hiragino Sans,Yu Gothic UI,Meiryo,sans-serif" role="img"><title>空き地に、表札だけの空の家が三軒</title>
+<rect width="1200" height="640" fill="#f4f0e6"/>
+<path d="M0 500H1200V640H0Z" fill="#ded5bd"/><path d="M0 500H1200" stroke="#26241f" stroke-width="6"/>
+<g transform="translate(70 0)" stroke="#26241f" stroke-width="7" stroke-linejoin="round" fill="none"><path d="M0 500V330L110 235L220 330V500Z" fill="#fff"/><path d="M85 500V410H140V500"/><path d="M25 350H75V395H25ZM150 350H200V395H150Z" stroke-dasharray="14 10" stroke-width="5"/>
+<path d="M255 500V430"/><path d="M225 378H292V432H225Z" fill="#fff" stroke="#22598c"/><text x="258" y="420" text-anchor="middle" font-size="40" font-weight="700" fill="#22598c" stroke="none">甲</text></g><g transform="translate(440 0)" stroke="#26241f" stroke-width="7" stroke-linejoin="round" fill="none"><path d="M0 500V330L110 235L220 330V500Z" fill="#fff"/><path d="M85 500V410H140V500"/><path d="M25 350H75V395H25ZM150 350H200V395H150Z" stroke-dasharray="14 10" stroke-width="5"/>
+<path d="M255 500V430"/><path d="M225 378H292V432H225Z" fill="#fff" stroke="#22598c"/><text x="258" y="420" text-anchor="middle" font-size="40" font-weight="700" fill="#22598c" stroke="none">乙</text></g><g transform="translate(810 0)" stroke="#26241f" stroke-width="7" stroke-linejoin="round" fill="none"><path d="M0 500V330L110 235L220 330V500Z" fill="#fff"/><path d="M85 500V410H140V500"/><path d="M25 350H75V395H25ZM150 350H200V395H150Z" stroke-dasharray="14 10" stroke-width="5"/>
+<path d="M255 500V430"/><path d="M225 378H292V432H225Z" fill="#fff" stroke="#22598c"/><text x="258" y="420" text-anchor="middle" font-size="40" font-weight="700" fill="#22598c" stroke="none">丙</text></g>
+<g fill="none" stroke="#8d8568" stroke-width="5" stroke-linecap="round"><path d="M40 560l12 -26l10 26M390 600l12 -26l10 26M760 556l12 -26l10 26M1130 596l12 -26l10 26"/></g>
+<text x="600" y="110" text-anchor="middle" font-size="50" fill="#26241f">表札だけの家が、作品の数だけ</text>
+</svg>
